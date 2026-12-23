@@ -2,6 +2,32 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v1.0.17 — 2026-12-23
+
+影响面：memo-qahelper(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 对齐 MC4 合并后的系列同步与更新检查：识别并入 MC4 的 TXT、停用独立 TXT 入口。
+- 更新清单/维护路由；不改变产品答疑业务契约。
+
+## v1.0.15-beta — 2026-12-23
+
+影响面：memo-qahelper(scripts/check_updates.py, scripts/test_check_updates.py, SKILL.md, README.md, scripts/import_guide.py)
+
+### 变更
+
+- 系列同步和新技能发现均跳过已并入 MC4 的 Memo-TXT，旧清单也不会重新推荐安装。
+- 对齐 MC4 的网页粘贴稿教程。用法咨询与成卡交付分开，实际制卡、改稿和导入统一交 MC4。
+
+## v1.0.14-beta — 2026-12-23
+
+影响面：memo-qahelper(README.md, SKILL.md, references/satellites.md, references/sources.md)
+
+### 变更
+
+- 将 TXT 容器与导入支持指向 MC4 内置模块，并从 Memo 系列安装清单移除 Memo-TXT 支线。
+
 ## v1.0.13 — 2026-12-09
 
 影响面：memo-qahelper(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
